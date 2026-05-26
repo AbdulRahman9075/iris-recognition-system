@@ -1,0 +1,36 @@
+
+=============================================================
+  IRIS RECOGNITION — ACADEMIC EVALUATION REPORT
+=============================================================
+
+  Model          : Siamese CNN with Contrastive Loss
+  Embedding Dim  : 128
+  Architecture   : Conv32 > BN > MP > Conv64 > BN > MP > GAP > DO > Dense128
+
+─────────────────────────────────────────────────────────────
+  BIOMETRIC METRICS
+─────────────────────────────────────────────────────────────
+  Equal Error Rate (EER)     : 38.56%
+  Optimal Threshold          : 0.0156
+
+─────────────────────────────────────────────────────────────
+  CLASSIFICATION METRICS  (@ Optimal Threshold)
+─────────────────────────────────────────────────────────────
+  Accuracy                   : 61.44%
+  Precision                  : 61.46%
+  Recall                     : 61.36%
+  F1-Score                   : 61.41%
+
+─────────────────────────────────────────────────────────────
+  ROC ANALYSIS
+─────────────────────────────────────────────────────────────
+  AUC Score                  : 0.6571
+
+─────────────────────────────────────────────────────────────
+  GENERATED PLOTS
+─────────────────────────────────────────────────────────────
+  results/distance_distribution.png
+  results/roc_curve.png
+  results/far_frr_curve.png
+  results/confusion_matrix.png
+=============================================================
